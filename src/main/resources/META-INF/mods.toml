@@ -1,0 +1,47 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/erutobusiness"
+
+[[mixins]]
+config="sworddisplayanything.mixins.json"
+
+[[mods]]
+modId="sworddisplayanything"
+version="1.0.0"
+displayName="Sword Display Anything"
+authors="erutobusiness"
+description='''
+Lets Sword Displays hold any item, not just swords and axes.
+
+Sword Displays accepts an item only when it is in one of three tags: its own sworddisplay:swords,
+minecraft:swords, or minecraft:axes. Tags cannot express "anything", so this mod redirects those
+three tag checks inside SwordDisplayBlock#use and accepts any non-empty stack instead.
+
+Wall displays and cases inherit SwordDisplayBlock without overriding use, so all 78 blocks are
+covered by the single mixin. The block entity stores the shown item as a plain ItemStack under the
+displayed_item NBT key and the renderer draws that stack directly - there is no cast to SwordItem
+anywhere in the mod - so arbitrary items cannot break it. How they look is another matter: the
+stand's rotation and scale were built for flat sword models.
+'''
+
+[[dependencies.sworddisplayanything]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.sworddisplayanything]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.20.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.sworddisplayanything]]
+    modId="sworddisplay"
+    mandatory=true
+    versionRange="[2.1.0,)"
+    ordering="AFTER"
+    side="BOTH"

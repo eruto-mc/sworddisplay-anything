@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.erutobusiness.sworddisplayanything.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "sworddisplayanything.refmap.json",
+  "mixins": [
+    "SwordDisplayBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
