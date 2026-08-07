@@ -18,7 +18,7 @@ Sword Displays が受け付けるのは**タグ照合3つだけ**:
 | `ItemTags.SWORDS` | `minecraft:swords` |
 | `ItemTags.AXES` | `minecraft:axes` |
 
-個別に増やすだけなら datapack でタグに足せば済む（→ [datapacks/sword_display_extra](../../datapacks/sword_display_extra/)）。
+個別に増やすだけなら datapack でタグに足せば済む。
 ただし**タグにワイルドカードが無い**ので「何でも置ける」は datapack では書けない。
 部の要望は「クリーバーも本も飾りたい＝**何を飾るかはプレイヤーの気持ち**」なので、判定ごと外した。
 
