@@ -5,7 +5,7 @@ Sword Displays の剣立て・壁掛け・ケースに **「剣・斧」以外�
 - **対象**: Minecraft 1.20.1 / Forge 47 系。**side=BOTH**（判定自体はサーバ側で走るが、構成を揃えるため両方に置く）
 - **前提**: `sworddisplay`（Sword Displays 2.1.0 以降）。無ければ読み込まれない
 - **ビルド**: Git Bash から
-  `export JAVA_HOME="c:/@projects/minecraft-club/worlds/world-3/dev/jdk17/jdk-17.0.19+10" && ./gradlew build --no-daemon`
+  `export JAVA_HOME=/path/to/jdk-17 && ./gradlew build --no-daemon`（JDK 17）
   → `build/libs/sworddisplay_anything-1.0.0.jar`（4KB・**ビルド確認済み / 実機は未確認**）
 
 ## なぜ作ったか
