@@ -33,11 +33,20 @@ mixin {
     config 'sworddisplayanything.mixins.json'
 }
 
+repositories {
+    // CurseForge の任意のファイルを取れる maven。
+    // ⚠ **ファイルIDで指す**ので、Modrinth の「同じ版番号で Forge/Fabric が併存」も
+    //    「版名に + が入る」も起きない。Modrinth に無いMODはこちらを使う。
+    maven { url = "https://cursemaven.com" }
+}
+
 dependencies {
     minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
     // Mixin のターゲット解決用。実行時は同梱しない（利用者が入れている本体に当てる）
-    compileOnly files('libs/sworddisplay.jar')
+    // Sword Displays 2.1.0（Modrinth に無いので CurseForge から）。
+    // instance/mods の実物 sworddisplay-1.20.1-2.1.0.jar と同じファイル。
+    compileOnly "curse.maven:sword-displays-392762:7089875"
 }
 
 jar {
