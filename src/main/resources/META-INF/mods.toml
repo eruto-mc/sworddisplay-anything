@@ -42,7 +42,7 @@ stand's rotation and scale were built for flat sword models.
 # ⚠ versionRange は "[0,)"（版を縛らない）。Sword Displays の version 文字列は
 # "1.20.1-2.1.0" で、"[2.1.0,)" と Maven 比較すると先頭の 1 < 2 で不足と判定され、
 # サーバもクライアントも起動しない（2026-08-02 に Docker 起動テストで実際に落ちた。
-# JourneyMap 6.0.0-beta.5 × JourneyPAC で踏んだのと同型の罠）。
+# JourneyMap 6.0.0-beta.5 × JourneyPAC で踏んだのと同型の問題）。
 # ここで見たいのは「入っているか」だけなので、版は縛らない。
 [[dependencies.sworddisplayanything]]
     modId="sworddisplay"
